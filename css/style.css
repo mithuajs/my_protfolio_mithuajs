@@ -2274,3 +2274,502 @@ textarea:focus-visible {
     }
 
 }
+
+
+
+/* CONTACT SOCIAL BADGES */
+
+.contact-social-area {
+    margin-top: 25px;
+}
+
+.contact-social-area h4 {
+    color: #a3ff12;
+    margin-bottom: 15px;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.contact-socials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.contact-socials a {
+    display: inline-flex;
+    transition: 0.3s ease;
+}
+
+.contact-socials a:hover {
+    transform: translateY(-4px);
+    filter: drop-shadow(0 0 8px #a3ff12);
+}
+
+
+/* FOOTER SOCIAL LINKS */
+
+.footer-socials {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    padding: 25px 0;
+}
+
+.footer-socials a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.footer-socials a:hover {
+    color: #a3ff12;
+}
+
+
+/* CONTACT & FOOTER SPACING */
+
+.contact-section {
+    margin-bottom: 0 !important;
+    padding-bottom: 60px;
+}
+
+.footer-section {
+    margin-top: 0 !important;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .contact-socials {
+        gap: 8px;
+    }
+
+    .footer-socials {
+        gap: 15px;
+    }
+
+    .footer-socials a {
+        font-size: 12px;
+    }
+}
+
+
+/* =====================================
+   MITHU.DEV - RESPONSIVE DESIGN
+   Mobile + Tablet + Desktop
+===================================== */
+
+/* TABLET */
+@media (max-width: 992px) {
+
+    .container {
+        width: 90%;
+        max-width: 100%;
+    }
+
+    .hero-container {
+        gap: 35px;
+    }
+
+    .hero-title {
+        font-size: clamp(36px, 6vw, 55px);
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .education-container,
+    .about-container {
+        gap: 35px;
+    }
+}
+
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .container {
+        width: 90%;
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    /* NAVBAR */
+
+    .navbar .container {
+        width: 90%;
+    }
+
+    .nav-menu {
+        gap: 15px;
+    }
+
+    .nav-btn {
+        display: none;
+    }
+
+    /* HERO */
+
+    .hero {
+        padding: 100px 0 60px;
+    }
+
+    .hero-container {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 45px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-badge {
+        font-size: 10px;
+        justify-content: center;
+    }
+
+    .hero-title {
+        font-size: clamp(32px, 8vw, 48px);
+        line-height: 1.2;
+    }
+
+    .hero-subtitle {
+        font-size: 20px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-buttons,
+    .hero-socials {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-visual {
+        width: 100%;
+        max-width: 350px;
+        margin: auto;
+    }
+
+    .floating-tag {
+        font-size: 11px;
+    }
+
+    /* SECTION HEADING */
+
+    .section-heading {
+        text-align: center;
+        margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+        font-size: clamp(28px, 7vw, 38px);
+    }
+
+    .section-heading p {
+        font-size: 13px;
+    }
+
+    /* ABOUT */
+
+    .about-container,
+    .education-container {
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .about-content,
+    .education-content,
+    .about-visual,
+    .education-visual {
+        width: 100%;
+    }
+
+    .about-info,
+    .education-details {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    /* SKILLS */
+
+    .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .skill-card {
+        padding: 18px 12px;
+    }
+
+    .skill-card h3 {
+        font-size: 16px;
+    }
+
+    .skill-card p {
+        font-size: 12px;
+    }
+
+    /* PROJECTS */
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .project-card {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .project-content {
+        padding: 20px;
+    }
+
+    .project-content h3 {
+        font-size: 20px;
+    }
+
+    .project-content p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .project-tech {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .project-link {
+        display: inline-flex;
+        margin-top: 10px;
+    }
+
+    /* CONTACT */
+
+    .contact-section {
+        padding: 55px 0;
+        margin: 0 !important;
+    }
+
+    .contact-container {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        width: 100%;
+    }
+
+    .contact-info,
+    .contact-form-wrapper {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .contact-info h3 {
+        font-size: 25px;
+        line-height: 1.4;
+    }
+
+    .contact-info p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .contact-item {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+        min-width: 0;
+    }
+
+    .contact-item a {
+        overflow-wrap: anywhere;
+        word-break: break-word;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .contact-form button {
+        width: 100%;
+    }
+
+    /* CONTACT SOCIAL BADGES */
+
+    .contact-socials {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 9px;
+    }
+
+    .contact-socials img {
+        max-width: 100%;
+        height: 25px;
+    }
+
+    /* FOOTER */
+
+    .footer-section {
+        margin: 0 !important;
+        padding: 35px 0 20px;
+        width: 100%;
+    }
+
+    .footer-top {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 18px;
+    }
+
+    .footer-top p {
+        max-width: 280px;
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .footer-socials {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 14px;
+        padding: 22px 5px;
+    }
+
+    .footer-socials a {
+        font-size: 12px;
+    }
+
+    .footer-bottom {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 12px;
+    }
+
+    .footer-bottom p {
+        font-size: 11px;
+        line-height: 1.7;
+    }
+
+    /* BACK TO TOP */
+
+    .back-to-top-btn {
+        right: 15px;
+        bottom: 15px;
+    }
+
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .hero-title {
+        font-size: 33px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons a {
+        width: 100%;
+        box-sizing: border-box;
+        justify-content: center;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .about-info,
+    .education-details {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info h3 {
+        font-size: 22px;
+    }
+
+    .contact-socials {
+        gap: 7px;
+    }
+
+    .contact-socials img {
+        height: 23px;
+    }
+
+    .footer-socials {
+        gap: 12px;
+    }
+
+    .footer-socials a {
+        font-size: 11px;
+    }
+
+}
+
+
+/* EXTRA SMALL MOBILE */
+
+@media (max-width: 360px) {
+
+    .hero-title {
+        font-size: 29px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-content {
+        padding: 15px;
+    }
+
+    .contact-socials img {
+        height: 21px;
+    }
+
+}
